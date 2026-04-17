@@ -1,0 +1,199 @@
+{
+  "success": true,
+  "message": "HR Dashboard with all navigation options",
+  "data": {
+    "header": {
+      "job_id": "JOB001",
+      "job_title": "Java Developer - Mid Level",
+      "department": "Engineering",
+      "location": "Seattle, WA",
+      "posted_date": "2026-04-01",
+      "total_applications": 15
+    },
+    "tabs_navigation": {
+      "label": "Select a tab to filter candidates:",
+      "options": [
+        {
+          "id": "all",
+          "tab_name": "All Candidates",
+          "icon": "👥",
+          "count": 15,
+          "active": true,
+          "description": "View all candidates who applied"
+        },
+        {
+          "id": "new",
+          "tab_name": "New",
+          "icon": "🆕",
+          "count": 4,
+          "active": false,
+          "description": "New applications to review"
+        },
+        {
+          "id": "under_review",
+          "tab_name": "Under Review",
+          "icon": "👁️",
+          "count": 3,
+          "active": false,
+          "description": "Currently being reviewed"
+        },
+        {
+          "id": "shortlisted",
+          "tab_name": "Shortlisted",
+          "icon": "⭐",
+          "count": 2,
+          "active": false,
+          "description": "Candidates shortlisted for interview"
+        },
+        {
+          "id": "interview",
+          "tab_name": "Interview",
+          "icon": "📅",
+          "count": 1,
+          "active": false,
+          "description": "Interview scheduled"
+        },
+        {
+          "id": "offer",
+          "tab_name": "Offer",
+          "icon": "📋",
+          "count": 0,
+          "active": false,
+          "description": "Offer extended"
+        },
+        {
+          "id": "hired",
+          "tab_name": "Hired",
+          "icon": "✅",
+          "count": 0,
+          "active": false,
+          "description": "Successfully hired"
+        },
+        {
+          "id": "rejected",
+          "tab_name": "Rejected",
+          "icon": "❌",
+          "count": 5,
+          "active": false,
+          "description": "Rejected candidates"
+        }
+      ]
+    },
+    "filters_section": {
+      "label": "Filter Options:",
+      "options": [
+        {"id": "match_all", "label": "All Matches", "selected": true},
+        {"id": "match_70", "label": "70%+ Match", "selected": false},
+        {"id": "match_80", "label": "80%+ Match", "selected": false},
+        {"id": "match_90", "label": "90%+ Match", "selected": false}
+      ]
+    },
+    "sort_section": {
+      "label": "Sort By:",
+      "options": [
+        {"id": "match_desc", "label": "Match % (High to Low)", "selected": true},
+        {"id": "match_asc", "label": "Match % (Low to High)", "selected": false},
+        {"id": "exp_desc", "label": "Experience (High to Low)", "selected": false},
+        {"id": "exp_asc", "label": "Experience (Low to High)", "selected": false},
+        {"id": "date_desc", "label": "Recent Applications", "selected": false},
+        {"id": "date_asc", "label": "Oldest Applications", "selected": false},
+        {"id": "name_asc", "label": "Name (A-Z)", "selected": false}
+      ]
+    },
+    "candidate_list_view": {
+      "instruction": "Click 👤 (Human) icon next to any candidate to view full profile details",
+      "candidates": [
+        {
+          "id": "C003",
+          "name": "Michael Chen",
+          "match_percentage": 94,
+          "match_grade": "A",
+          "status": "shortlisted",
+          "applied_date": "2026-04-08",
+          "experience_years": 4,
+          "current_role": "Java Developer",
+          "current_company": "FinanceApp Corp",
+          "location": "Seattle, WA",
+          "human_icon": "👤",
+          "human_icon_action": "click_to_view_full_profile",
+          "profile_state": "collapsed",
+          "quick_preview": {
+            "email": "michael.chen@email.com",
+            "top_skills": "Java, Spring Boot, Microservices",
+            "education": "M.S. Computer Science",
+            "certifications_count": 2
+          }
+        },
+        {
+          "id": "C013",
+          "name": "Daniel Thomas",
+          "match_percentage": 78,
+          "match_grade": "B+",
+          "status": "new",
+          "applied_date": "2026-04-15",
+          "experience_years": 2,
+          "current_role": "Software Developer",
+          "current_company": "DevStudio",
+          "location": "Miami, FL",
+          "human_icon": "👤",
+          "human_icon_action": "click_to_view_full_profile",
+          "profile_state": "collapsed"
+        },
+        {
+          "id": "C004",
+          "name": "Sarah Johnson",
+          "match_percentage": 72,
+          "match_grade": "B+",
+          "status": "new",
+          "applied_date": "2026-04-14",
+          "experience_years": 3,
+          "current_role": "Software Developer",
+          "current_company": "StartupXYZ",
+          "location": "Austin, TX",
+          "human_icon": "👤",
+          "human_icon_action": "click_to_view_full_profile",
+          "profile_state": "collapsed"
+        },
+        {
+          "id": "C001",
+          "name": "John Smith",
+          "match_percentage": 68,
+          "match_grade": "B",
+          "status": "new",
+          "applied_date": "2026-04-10",
+          "experience_years": 1,
+          "current_role": "Junior Developer",
+          "current_company": "TechStart Inc.",
+          "location": "New York, NY",
+          "human_icon": "👤",
+          "human_icon_action": "click_to_view_full_profile",
+          "profile_state": "collapsed"
+        },
+        {
+          "id": "C002",
+          "name": "Emily Davis",
+          "match_percentage": 45,
+          "match_grade": "D",
+          "status": "new",
+          "applied_date": "2026-04-12",
+          "experience_years": 0,
+          "current_role": "Recent Graduate",
+          "current_company": "N/A",
+          "location": "San Francisco, CA",
+          "human_icon": "👤",
+          "human_icon_action": "click_to_view_full_profile",
+          "profile_state": "collapsed"
+        }
+      ]
+    },
+    "dashboard_stats": {
+      "total_applications": 15,
+      "average_match": 72,
+      "top_match": 94,
+      "shortlisted": 2,
+      "interviews_scheduled": 1,
+      "offers_extended": 0,
+      "hired": 0
+    }
+  }
+}

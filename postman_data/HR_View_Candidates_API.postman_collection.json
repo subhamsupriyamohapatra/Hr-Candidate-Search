@@ -1,0 +1,344 @@
+{
+  "info": {
+    "_postman_id": "hr-job-candidates-api",
+    "name": "HR - Job Candidates View API",
+    "description": "API for HR to view candidates who applied for a job opening with match percentage calculation",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://api.yourplatform.com",
+      "type": "string"
+    },
+    {
+      "key": "authToken",
+      "value": "your-hr-bearer-token",
+      "type": "string"
+    },
+    {
+      "key": "jobId",
+      "value": "JOB001",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "1. Get Candidates for Job (Sorted by Match %)",
+      "item": [
+        {
+          "name": "GET All Candidates - Sorted by Match Percentage (Descending)",
+          "request": {
+            "name": "GET All Candidates - Sorted by Match Percentage (Descending)",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"},
+              {"key": "Content-Type", "value": "application/json", "type": "text"}
+            ],
+            "description": "Retrieve all candidates who applied for this job, sorted by match percentage in decreasing order",
+            "urlencoded": [],
+            "queryparams": []
+          },
+          "response": []
+        },
+        {
+          "name": "GET Candidates - Filter by Minimum Match %",
+          "request": {
+            "name": "GET Candidates - Filter by Minimum Match %",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?min_match=70",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+              "query": [
+                {"key": "min_match", "value": "70", "description": "Minimum match percentage filter"},
+                {"key": "sort_by", "value": "match_percentage", "disabled": false},
+                {"key": "order", "value": "desc", "disabled": false}
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get only candidates with match percentage >= 70%"
+          },
+          "response": []
+        },
+        {
+          "name": "GET Candidates - Paginated",
+          "request": {
+            "name": "GET Candidates - Paginated",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?page=1&limit=5",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+              "query": [
+                {"key": "page", "value": "1"},
+                {"key": "limit", "value": "5"},
+                {"key": "sort_by", "value": "match_percentage"},
+                {"key": "order", "value": "desc"}
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get first 5 candidates with pagination"
+          },
+          "response": []
+        },
+        {
+          "name": "GET Candidates - Filter by Grade",
+          "request": {
+            "name": "GET Candidates - Filter by Grade",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?grade=A&grade=B%2B",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+              "query": [
+                {"key": "grade", "value": "A", "description": "Filter by grade A"},
+                {"key": "grade", "value": "B+", "description": "Filter by grade B+"},
+                {"key": "sort_by", "value": "match_percentage"},
+                {"key": "order", "value": "desc"}
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get only A and B+ grade candidates"
+          },
+          "response": []
+        },
+        {
+          "name": "GET Candidates - Filter by Status",
+          "request": {
+            "name": "GET Candidates - Filter by Status",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?status=new",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+              "query": [
+                {"key": "status", "value": "new"},
+                {"key": "sort_by", "value": "match_percentage"},
+                {"key": "order", "value": "desc"}
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get only new (not reviewed) candidates"
+          },
+          "response": []
+        },
+        {
+          "name": "GET Candidates - Sort by Experience",
+          "request": {
+            "name": "GET Candidates - Sort by Experience",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?sort_by=experience&order=desc",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+              "query": [
+                {"key": "sort_by", "value": "experience"},
+                {"key": "order", "value": "desc"}
+              ]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get candidates sorted by experience years (descending)"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "2. Get Candidate Details with Match Analysis",
+      "item": [
+        {
+          "name": "GET Candidate Details - Michael Chen (Top Match)",
+          "request": {
+            "name": "GET Candidate Details - Michael Chen (Top Match)",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C003",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C003"]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get detailed profile and match analysis for Michael Chen (94% match)"
+          },
+          "response": []
+        },
+        {
+          "name": "GET Candidate Details - Daniel Thomas",
+          "request": {
+            "name": "GET Candidate Details - Daniel Thomas",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C013",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C013"]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get detailed profile and match analysis for Daniel Thomas (78% match)"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "3. Update Candidate Status",
+      "item": [
+        {
+          "name": "PATCH - Shortlist Candidate",
+          "request": {
+            "name": "PATCH - Shortlist Candidate",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C003/status",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C003", "status"]
+            },
+            "method": "PATCH",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"},
+              {"key": "Content-Type", "value": "application/json", "type": "text"}
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"shortlisted\",\n  \"notes\": \"Strong technical background matching requirements - proceeding to interview\"\n}"
+            },
+            "description": "Shortlist Michael Chen for interview"
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH - Schedule Interview",
+          "request": {
+            "name": "PATCH - Schedule Interview",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C003/status",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C003", "status"]
+            },
+            "method": "PATCH",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"},
+              {"key": "Content-Type", "value": "application/json", "type": "text"}
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"interview_scheduled\",\n  \"notes\": \"Technical interview scheduled\",\n  \"scheduled_date\": \"2026-04-20\",\n  \"interview_time\": \"10:00 AM PST\",\n  \"interview_type\": \"video\",\n  \"interviewers\": [\"Hiring Manager - John Doe\", \"Tech Lead - Jane Smith\"],\n  \"duration_minutes\": 60\n}"
+            },
+            "description": "Schedule technical interview for Michael Chen"
+          },
+          "response": []
+        },
+        {
+          "name": "PATCH - Reject Candidate",
+          "request": {
+            "name": "PATCH - Reject Candidate",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C002/status",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C002", "status"]
+            },
+            "method": "PATCH",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"},
+              {"key": "Content-Type", "value": "application/json", "type": "text"}
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"status\": \"rejected\",\n  \"notes\": \"Experience does not meet minimum requirements (2+ years needed)\",\n  \"reason\": \"experience_mismatch\"\n}"
+            },
+            "description": "Reject Emily Davis - insufficient experience"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "4. Bulk Actions",
+      "item": [
+        {
+          "name": "POST - Bulk Shortlist Top Candidates",
+          "request": {
+            "name": "POST - Bulk Shortlist Top Candidates",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/bulk-action",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "bulk-action"]
+            },
+            "method": "POST",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"},
+              {"key": "Content-Type", "value": "application/json", "type": "text"}
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"action\": \"shortlist\",\n  \"candidate_ids\": [\"C003\", \"C013\", \"C004\"],\n  \"notes\": \"Moving top matched candidates (70%+ match) to shortlist\"\n}"
+            },
+            "description": "Bulk shortlist top 3 candidates with 70%+ match"
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "5. Dashboard & Reports",
+      "item": [
+        {
+          "name": "GET Job Dashboard",
+          "request": {
+            "name": "GET Job Dashboard",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/dashboard",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "dashboard"]
+            },
+            "method": "GET",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"}
+            ],
+            "description": "Get comprehensive dashboard with match distribution and statistics"
+          },
+          "response": []
+        },
+        {
+          "name": "POST - Compare Candidates",
+          "request": {
+            "name": "POST - Compare Candidates",
+            "url": {
+              "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/compare",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "compare"]
+            },
+            "method": "POST",
+            "header": [
+              {"key": "Authorization", "value": "Bearer {{authToken}}", "type": "text"},
+              {"key": "Content-Type", "value": "application/json", "type": "text"}
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"candidate_ids\": [\"C003\", \"C013\", \"C004\", \"C001\"]\n}"
+            },
+            "description": "Compare top 4 candidates side by side"
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "success": true,
+  "message": "Full candidate profile retrieved successfully",
+  "data": {
+    "candidate_id": "C003",
+    "profile_status": "expanded",
+    "human_icon_clicked": true,
+    "name": "Michael Chen",
+    "match_percentage": 94,
+    "match_grade": "A",
+    "status": "shortlisted",
+    "applied_date": "2026-04-08",
+    "applied_role": "Java Developer - Mid Level",
+    "full_profile": {
+      "contact_information": {
+        "email": "michael.chen@email.com",
+        "phone": "+1-555-0103",
+        "alternate_phone": null,
+        "linkedin_url": "https://linkedin.com/in/michaelchen-senior",
+        "github_url": "https://github.com/michaelchen",
+        "portfolio_url": "https://michaelchen.tech",
+        "resume_url": "https://resumes.example.com/michaelchen.pdf"
+      },
+      "professional_summary": {
+        "current_designation": "Java Developer",
+        "current_company": "FinanceApp Corp",
+        "years_of_experience": 4,
+        "current_location": "Seattle, WA",
+        "willing_to_relocate": true,
+        "notice_period_days": 21,
+        "preferred_work_mode": "Hybrid",
+        "expected_salary": {
+          "min": 95000,
+          "max": 115000,
+          "currency": "USD"
+        }
+      },
+      "skills": {
+        "technical_skills": {
+          "must_have_skills": {
+            "label": "Required Skills",
+            "matched": ["Java", "Spring Boot", "Spring MVC", "Hibernate/JPA", "REST APIs", "PostgreSQL", "Docker", "Git"],
+            "all_matched": true,
+            "match_count": "8/8"
+          },
+          "good_to_have_skills": {
+            "label": "Preferred Skills",
+            "matched": ["Microservices", "Kafka", "Redis", "Kubernetes", "AWS"],
+            "match_count": "5/7"
+          },
+          "extra_skills": ["MongoDB", "Azure", "GraphQL", "CI/CD", "Jenkins", "Mockito"]
+        },
+        "soft_skills": ["Leadership", "Communication", "Problem Solving", "Mentoring"],
+        "languages": ["English", "Mandarin", "Hindi"]
+      },
+      "education": [
+        {
+          "degree": "M.S. Computer Science",
+          "field": "Computer Science",
+          "institution": "University of Washington",
+          "location": "Seattle, WA",
+          "year": 2020,
+          "gpa": "3.9",
+          "highlights": ["Dean's List", "Research Assistant"]
+        },
+        {
+          "degree": "B.Tech Computer Science",
+          "field": "Computer Science",
+          "institution": "IIT Delhi",
+          "location": "India",
+          "year": 2018,
+          "gpa": "3.7",
+          "highlights": ["Top 5% of class"]
+        }
+      ],
+      "certifications": [
+        {
+          "name": "Oracle Certified Professional - Java SE 11",
+          "issuer": "Oracle",
+          "year": 2023,
+          "expiry": "No Expiry",
+          "credential_id": "OCP-JAVA-2023-XXXX",
+          "url": "https://verify.oracle.com/XXXX"
+        },
+        {
+          "name": "AWS Solutions Architect Associate",
+          "issuer": "Amazon Web Services",
+          "year": 2023,
+          "expiry": "2026",
+          "credential_id": "AWS-SAA-2023-XXXX",
+          "url": "https://aws.amazon.com/verify/XXXX"
+        }
+      ],
+      "work_experience": [
+        {
+          "company": "FinanceApp Corp",
+          "designation": "Java Developer",
+          "type": "Full-time",
+          "duration": "Jan 2022 - Present",
+          "location": "Seattle, WA",
+          "current": true,
+          "responsibilities": [
+            "Developed microservices for fintech platform handling 1M+ daily transactions",
+            "Led team of 3 developers on payment module development",
+            "Reduced API response time by 40% through optimization",
+            "Implemented CI/CD pipeline reducing deployment time by 60%",
+            "Mentored 2 junior developers"
+          ],
+          "achievements": [
+            "Awarded 'Top Performer' Q4 2025",
+            "Led microservices migration project"
+          ]
+        },
+        {
+          "company": "TechSolutions Inc.",
+          "designation": "Junior Java Developer",
+          "type": "Full-time",
+          "duration": "Jul 2020 - Dec 2021",
+          "location": "Remote",
+          "current": false,
+          "responsibilities": [
+            "Built RESTful APIs for e-commerce platform",
+            "Managed database migrations using Flyway",
+            "Wrote comprehensive unit tests achieving 85% coverage"
+          ],
+          "achievements": [
+            "Promoted after 1 year"
+          ]
+        }
+      ],
+      "projects": [
+        {
+          "name": "Payment Gateway Integration",
+          "description": "Secure payment processing system for fintech platform",
+          "technologies": ["Java", "Spring Boot", "PostgreSQL", "Redis", "AWS"],
+          "duration": "8 months",
+          "role": "Lead Developer",
+          "highlights": [
+            "Processed $5M+ daily transactions",
+            "99.99% uptime achieved",
+            "PCI-DSS compliant"
+          ]
+        },
+        {
+          "name": "Real-time Analytics Dashboard",
+          "description": "Streaming data visualization platform",
+          "technologies": ["Java", "Kafka", "Elasticsearch", "React", "D3.js"],
+          "duration": "6 months",
+          "role": "Backend Developer",
+          "highlights": [
+            "Processed 100K+ events/second",
+            "Sub-second latency"
+          ]
+        }
+      ],
+      "match_analysis": {
+        "overall_match_percentage": 94,
+        "grade": "A",
+        "breakdown": {
+          "technical_skills": {"score": 36, "max_score": 40, "percentage": 90},
+          "experience": {"score": 23, "max_score": 25, "percentage": 92},
+          "education": {"score": 14, "max_score": 15, "percentage": 93},
+          "certifications": {"score": 9, "max_score": 10, "percentage": 90},
+          "soft_skills": {"score": 10, "max_score": 10, "percentage": 100}
+        },
+        "bonus_points": 2,
+        "bonus_breakdown": {"portfolio_url": 2},
+        "skill_gaps": {
+          "critical": [],
+          "minor": [],
+          "recommendations": ["Candidate exceeds requirements in multiple areas"]
+        }
+      },
+      "timeline": {
+        "applied": "2026-04-08T10:30:00Z",
+        "last_updated": "2026-04-10T14:20:00Z",
+        "status_history": [
+          {"status": "new", "timestamp": "2026-04-08T10:30:00Z", "by": "System"},
+          {"status": "shortlisted", "timestamp": "2026-04-10T14:20:00Z", "by": "HR Admin"}
+        ]
+      },
+      "recruiter_notes": [
+        {
+          "note": "Strong technical background matching requirements",
+          "added_by": "HR Admin",
+          "added_at": "2026-04-10T14:20:00Z"
+        }
+      ]
+    },
+    "quick_actions": [
+      {"action": "schedule_interview", "label": "📅 Schedule Interview", "available": true},
+      {"action": "download_resume", "label": "📄 Download Resume", "available": true},
+      {"action": "send_email", "label": "✉️ Send Email", "available": true},
+      {"action": "reject", "label": "❌ Reject", "available": true},
+      {"action": "add_to_pool", "label": "⭐ Add to Talent Pool", "available": true}
+    ]
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "job_opening": {
+    "job_id": "JOB001",
+    "job_title": "Java Developer - Mid Level",
+    "role": "java_developer",
+    "level": "mid",
+    "location": "Seattle, WA",
+    "experience_required": "2-5 years",
+    "salary_range": "$75,000 - $110,000",
+    "total_applications": 15,
+    "active_applications": 12
+  },
+  "requirements_summary": {
+    "must_have_skills": ["Java", "Spring Boot", "Spring MVC", "Hibernate/JPA", "REST APIs", "PostgreSQL/MySQL", "Git", "Docker"],
+    "good_to_have_skills": ["Microservices", "Spring Cloud", "Kafka", "Redis", "Kubernetes", "CI/CD", "AWS"],
+    "education": "Bachelor's in Computer Science (Master's preferred)",
+    "experience": "2-5 years"
+  },
+  "candidates_sorted_by_match": [
+    {
+      "rank": 1,
+      "match_percentage": 94,
+      "grade": "A",
+      "candidate_id": "C003",
+      "name": "Michael Chen",
+      "email": "michael.chen@email.com",
+      "phone": "+1-555-0103",
+      "linkedin": "linkedin.com/in/michaelchen-senior",
+      "github": "github.com/michaelchen",
+      "current_role": "Java Developer",
+      "current_company": "FinanceApp Corp",
+      "experience_years": 4,
+      "location": "Seattle, WA",
+      "notice_period": "21 days",
+      "expected_salary": "$95,000 - $115,000",
+      "willing_to_relocate": true,
+      "applied_date": "2026-04-08",
+      "status": "shortlisted",
+      "skills_match": {
+        "matched_must_have": ["Java", "Spring Boot", "Spring MVC", "Hibernate/JPA", "REST APIs", "PostgreSQL", "Docker", "Git"],
+        "missing_must_have": [],
+        "matched_good_to_have": ["Microservices", "Kafka", "Redis", "Kubernetes", "AWS"],
+        "extra_skills": ["MongoDB", "Azure", "GraphQL", "CI/CD", "Jenkins", "Mockito"]
+      },
+      "education": "M.S. Computer Science - University of Washington",
+      "certifications": ["OCP Java SE 11", "AWS Solutions Architect"],
+      "match_details": {
+        "technical_skills_score": "36/40",
+        "experience_score": "23/25",
+        "education_score": "14/15",
+        "certifications_score": "9/10",
+        "soft_skills_score": "10/10",
+        "bonus": "+2"
+      },
+      "recommendation": "Highly Recommended - Schedule Interview",
+      "actions": ["View Profile", "Schedule Interview", "Download Resume", "Shortlist", "Reject"]
+    },
+    {
+      "rank": 2,
+      "match_percentage": 78,
+      "grade": "B+",
+      "candidate_id": "C013",
+      "name": "Daniel Thomas",
+      "email": "daniel.thomas@email.com",
+      "phone": "+1-555-0113",
+      "linkedin": "linkedin.com/in/danielthomas-java",
+      "github": "github.com/danielt",
+      "current_role": "Software Developer",
+      "current_company": "DevStudio",
+      "experience_years": 2,
+      "location": "Miami, FL",
+      "notice_period": "14 days",
+      "expected_salary": "$65,000 - $80,000",
+      "willing_to_relocate": true,
+      "applied_date": "2026-04-15",
+      "status": "new",
+      "skills_match": {
+        "matched_must_have": ["Java", "Spring Boot", "Hibernate", "REST APIs", "PostgreSQL", "Git"],
+        "missing_must_have": ["Spring MVC", "Docker"],
+        "matched_good_to_have": ["Docker"],
+        "extra_skills": ["React"]
+      },
+      "education": "B.S. Computer Science - University of Florida",
+      "certifications": [],
+      "match_details": {
+        "technical_skills_score": "28/40",
+        "experience_score": "18/25",
+        "education_score": "12/15",
+        "certifications_score": "4/10",
+        "soft_skills_score": "8/10",
+        "bonus": "+1"
+      },
+      "recommendation": "Good Candidate - Review for Interview",
+      "actions": ["View Profile", "Shortlist", "Schedule Interview", "Download Resume", "Reject"]
+    },
+    {
+      "rank": 3,
+      "match_percentage": 72,
+      "grade": "B+",
+      "candidate_id": "C004",
+      "name": "Sarah Johnson",
+      "email": "sarah.johnson@email.com",
+      "phone": "+1-555-0104",
+      "linkedin": "linkedin.com/in/sarahjohnson-dev",
+      "github": "github.com/sarahj",
+      "current_role": "Software Developer",
+      "current_company": "StartupXYZ",
+      "experience_years": 3,
+      "location": "Austin, TX",
+      "notice_period": "14 days",
+      "expected_salary": "$85,000 - $100,000",
+      "willing_to_relocate": true,
+      "applied_date": "2026-04-14",
+      "status": "new",
+      "skills_match": {
+        "matched_must_have": ["Java", "Spring Boot", "REST APIs", "Git", "Agile"],
+        "missing_must_have": ["Spring MVC", "Hibernate", "PostgreSQL", "Docker"],
+        "matched_good_to_have": ["Agile"],
+        "extra_skills": ["React", "MySQL"]
+      },
+      "education": "B.S. Computer Science - UT Austin",
+      "certifications": [],
+      "match_details": {
+        "technical_skills_score": "26/40",
+        "experience_score": "17/25",
+        "education_score": "12/15",
+        "certifications_score": "2/10",
+        "soft_skills_score": "8/10",
+        "bonus": "+1"
+      },
+      "recommendation": "Consider for Interview",
+      "actions": ["View Profile", "Shortlist", "Download Resume", "Reject"]
+    },
+    {
+      "rank": 4,
+      "match_percentage": 68,
+      "grade": "B",
+      "candidate_id": "C001",
+      "name": "John Smith",
+      "email": "john.smith@email.com",
+      "phone": "+1-555-0101",
+      "linkedin": "linkedin.com/in/johnsmith-dev",
+      "github": "github.com/johnsmith",
+      "current_role": "Junior Software Developer",
+      "current_company": "TechStart Inc.",
+      "experience_years": 1,
+      "location": "New York, NY",
+      "notice_period": "14 days",
+      "expected_salary": "$55,000 - $70,000",
+      "willing_to_relocate": true,
+      "applied_date": "2026-04-10",
+      "status": "new",
+      "skills_match": {
+        "matched_must_have": ["Java", "OOP", "SQL", "Git", "JUnit"],
+        "missing_must_have": ["Spring Boot", "Spring MVC", "Hibernate", "REST APIs", "PostgreSQL", "Docker"],
+        "matched_good_to_have": [],
+        "extra_skills": ["Python", "Maven"]
+      },
+      "education": "B.S. Computer Science - NYU",
+      "certifications": ["OCA Java SE 8"],
+      "match_details": {
+        "technical_skills_score": "24/40",
+        "experience_score": "14/25",
+        "education_score": "12/15",
+        "certifications_score": "5/10",
+        "soft_skills_score": "8/10",
+        "bonus": "+1"
+      },
+      "recommendation": "Consider for Junior Role",
+      "actions": ["View Profile", "Consider for Entry Level", "Download Resume", "Keep in Pool"]
+    },
+    {
+      "rank": 5,
+      "match_percentage": 45,
+      "grade": "D",
+      "candidate_id": "C002",
+      "name": "Emily Davis",
+      "email": "emily.davis@email.com",
+      "phone": "+1-555-0102",
+      "linkedin": "linkedin.com/in/emilydavis-java",
+      "github": "github.com/emilydavis",
+      "current_role": "Recent Graduate",
+      "current_company": "N/A",
+      "experience_years": 0,
+      "location": "San Francisco, CA",
+      "notice_period": "30 days",
+      "expected_salary": "$50,000 - $60,000",
+      "willing_to_relocate": false,
+      "applied_date": "2026-04-12",
+      "status": "new",
+      "skills_match": {
+        "matched_must_have": ["Java", "SQL"],
+        "missing_must_have": ["Spring Boot", "Spring MVC", "Hibernate", "REST APIs", "PostgreSQL", "Docker", "Git"],
+        "matched_good_to_have": [],
+        "extra_skills": ["Python", "HTML", "CSS"]
+      },
+      "education": "B.S. Software Engineering - Stanford University",
+      "certifications": [],
+      "match_details": {
+        "technical_skills_score": "15/40",
+        "experience_score": "8/25",
+        "education_score": "13/15",
+        "certifications_score": "0/10",
+        "soft_skills_score": "6/10",
+        "bonus": "+0"
+      },
+      "recommendation": "Keep in Talent Pool for Future",
+      "actions": ["View Profile", "Keep in Talent Pool", "Consider for Internship"]
+    }
+  ],
+  "all_candidates_summary": {
+    "total": 15,
+    "by_grade": {
+      "A+": 0,
+      "A": 1,
+      "B+": 2,
+      "B": 1,
+      "C": 0,
+      "D": 1
+    },
+    "by_status": {
+      "new": 4,
+      "shortlisted": 1,
+      "interview_scheduled": 0,
+      "rejected": 0
+    }
+  },
+  "statistics": {
+    "average_match_percentage": 72,
+    "highest_match_percentage": 94,
+    "lowest_match_percentage": 45,
+    "candidates_above_70_percent": 3,
+    "candidates_above_50_percent": 4
+  }
+}

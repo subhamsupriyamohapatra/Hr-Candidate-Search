@@ -1,0 +1,120 @@
+{
+  "success": true,
+  "message": "Candidates retrieved successfully for the job opening",
+  "data": {
+    "job": {
+      "job_id": "JOB001",
+      "job_title": "Java Developer - Mid Level",
+      "total_applications": 15
+    },
+    "candidates_sorted_by_match_percentage": [
+      {
+        "rank": 1,
+        "candidate_id": "C003",
+        "name": "Michael Chen",
+        "match_percentage": 94,
+        "match_grade": "A",
+        "status": "shortlisted",
+        "experience_years": 4,
+        "current_role": "Java Developer @ FinanceApp Corp",
+        "location": "Seattle, WA",
+        "skills_match": {
+          "must_have": {"matched": 8, "total": 8},
+          "good_to_have": {"matched": 5, "total": 7}
+        },
+        "education": "M.S. Computer Science",
+        "certifications": ["OCP Java SE 11", "AWS Solutions Architect"],
+        "expected_salary": "$95,000 - $115,000",
+        "actions": ["View Profile", "Schedule Interview", "Resume"]
+      },
+      {
+        "rank": 2,
+        "candidate_id": "C013",
+        "name": "Daniel Thomas",
+        "match_percentage": 78,
+        "match_grade": "B+",
+        "status": "new",
+        "experience_years": 2,
+        "current_role": "Software Developer @ DevStudio",
+        "location": "Miami, FL",
+        "skills_match": {
+          "must_have": {"matched": 6, "total": 8},
+          "good_to_have": {"matched": 1, "total": 7}
+        },
+        "education": "B.S. Computer Science",
+        "certifications": [],
+        "expected_salary": "$65,000 - $80,000",
+        "actions": ["View Profile", "Shortlist", "Interview", "Resume"]
+      },
+      {
+        "rank": 3,
+        "candidate_id": "C004",
+        "name": "Sarah Johnson",
+        "match_percentage": 72,
+        "match_grade": "B+",
+        "status": "new",
+        "experience_years": 3,
+        "current_role": "Software Developer @ StartupXYZ",
+        "location": "Austin, TX",
+        "skills_match": {
+          "must_have": {"matched": 5, "total": 8},
+          "good_to_have": {"matched": 1, "total": 7}
+        },
+        "education": "B.S. Computer Science",
+        "certifications": [],
+        "expected_salary": "$85,000 - $100,000",
+        "actions": ["View Profile", "Shortlist", "Resume"]
+      },
+      {
+        "rank": 4,
+        "candidate_id": "C001",
+        "name": "John Smith",
+        "match_percentage": 68,
+        "match_grade": "B",
+        "status": "new",
+        "experience_years": 1,
+        "current_role": "Junior Developer @ TechStart Inc.",
+        "location": "New York, NY",
+        "skills_match": {
+          "must_have": {"matched": 5, "total": 8},
+          "good_to_have": {"matched": 0, "total": 7}
+        },
+        "education": "B.S. Computer Science",
+        "certifications": ["OCA Java SE 8"],
+        "expected_salary": "$55,000 - $70,000",
+        "actions": ["View Profile", "Entry Level?", "Resume"]
+      },
+      {
+        "rank": 5,
+        "candidate_id": "C002",
+        "name": "Emily Davis",
+        "match_percentage": 45,
+        "match_grade": "D",
+        "status": "new",
+        "experience_years": 0,
+        "current_role": "Recent Graduate",
+        "location": "San Francisco, CA",
+        "skills_match": {
+          "must_have": {"matched": 2, "total": 8},
+          "good_to_have": {"matched": 0, "total": 7}
+        },
+        "education": "B.S. Software Engineering",
+        "certifications": [],
+        "expected_salary": "$50,000 - $60,000",
+        "actions": ["View Profile", "Talent Pool", "Internship?"]
+      }
+    ],
+    "pagination": {
+      "page": 1,
+      "limit": 10,
+      "total": 15,
+      "showing": "1-5 of 15"
+    },
+    "summary": {
+      "average_match": 72,
+      "highest_match": 94,
+      "lowest_match": 45,
+      "candidates_above_70_percent": 3
+    }
+  }
+}

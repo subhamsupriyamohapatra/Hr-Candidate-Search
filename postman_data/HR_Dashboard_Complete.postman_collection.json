@@ -1,0 +1,116 @@
+{
+  "info": {
+    "_postman_id": "hr-dashboard-full",
+    "name": "HR Dashboard - Complete with Human Icon Profile View",
+    "description": "Complete HR Dashboard API with tabs, filters, and human icon profile view",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {"key": "baseUrl", "value": "https://api.yourplatform.com", "type": "string"},
+    {"key": "token", "value": "YOUR_BEARER_TOKEN", "type": "string"},
+    {"key": "jobId", "value": "JOB001", "type": "string"}
+  ],
+  "item": [
+    {
+      "name": "1. HR Dashboard - Main View (All Tabs & Options)",
+      "request": {
+        "name": "HR Dashboard Main View",
+        "url": {"raw": "{{baseUrl}}/api/v1/hr/dashboard/{{jobId}}", "host": ["{{baseUrl}}"], "path": ["api", "v1", "hr", "dashboard", "{{jobId}}"]},
+        "method": "GET",
+        "header": [{"key": "Authorization", "value": "Bearer {{token}}"}]
+      },
+      "response": []
+    },
+    {
+      "name": "2. Get Candidates by Tab (New, Shortlisted, etc.)",
+      "item": [
+        {
+          "name": "Get New Candidates",
+          "request": {
+            "name": "Get New Candidates",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?tab=new", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"], "query": [{"key": "tab", "value": "new"}]},
+            "method": "GET",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}]
+          }
+        },
+        {
+          "name": "Get Shortlisted Candidates",
+          "request": {
+            "name": "Get Shortlisted Candidates",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?tab=shortlisted", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"], "query": [{"key": "tab", "value": "shortlisted"}]},
+            "method": "GET",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}]
+          }
+        },
+        {
+          "name": "Get Interview Scheduled",
+          "request": {
+            "name": "Get Interview Scheduled",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?tab=interview", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"], "query": [{"key": "tab", "value": "interview"}]},
+            "method": "GET",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}]
+          }
+        },
+        {
+          "name": "Get Rejected Candidates",
+          "request": {
+            "name": "Get Rejected Candidates",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?tab=rejected", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"], "query": [{"key": "tab", "value": "rejected"}]},
+            "method": "GET",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}]
+          }
+        }
+      ]
+    },
+    {
+      "name": "3. 👤 Human Icon - View Full Profile (CLICK THIS)",
+      "item": [
+        {
+          "name": "👤 GET Full Profile - Click Human Icon",
+          "request": {
+            "name": "View Full Profile - Click Human Icon",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C003/profile", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C003", "profile"]},
+            "method": "GET",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}],
+            "description": "Click this to view FULL profile details (equivalent to clicking human icon)"
+          }
+        }
+      ]
+    },
+    {
+      "name": "4. Quick Actions on Candidate",
+      "item": [
+        {
+          "name": "📅 Schedule Interview",
+          "request": {
+            "name": "Schedule Interview",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C003/status", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C003", "status"]},
+            "method": "PATCH",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}, {"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\n  \"status\": \"interview_scheduled\",\n  \"interview_date\": \"2026-04-20\",\n  \"interview_time\": \"10:00 AM\",\n  \"interview_type\": \"video\"\n}"}
+          }
+        },
+        {
+          "name": "⭐ Shortlist Candidate",
+          "request": {
+            "name": "Shortlist Candidate",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C013/status", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C013", "status"]},
+            "method": "PATCH",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}, {"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\n  \"status\": \"shortlisted\",\n  \"notes\": \"Good match, proceeding to shortlist\"\n}"}
+          }
+        },
+        {
+          "name": "❌ Reject Candidate",
+          "request": {
+            "name": "Reject Candidate",
+            "url": {"raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C002/status", "host": ["{{baseUrl}}"], "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C002", "status"]},
+            "method": "PATCH",
+            "header": [{"key": "Authorization", "value": "Bearer {{token}}"}, {"key": "Content-Type", "value": "application/json"}],
+            "body": {"mode": "raw", "raw": "{\n  \"status\": \"rejected\",\n  \"reason\": \"experience_mismatch\"\n}"}
+          }
+        }
+      ]
+    }
+  ]
+}

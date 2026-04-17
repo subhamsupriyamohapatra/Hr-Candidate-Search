@@ -1,0 +1,521 @@
+{
+  "api_response": {
+    "status": "success",
+    "message": "Candidates retrieved successfully for the job opening",
+    "timestamp": "2026-04-16T10:30:00Z",
+    "request_id": "REQ-2026-0416-001"
+  },
+  "job_details": {
+    "job_id": "JOB001",
+    "job_title": "Java Developer - Mid Level",
+    "role": "java_developer",
+    "level": "mid",
+    "department": "Engineering",
+    "employment_type": "Full-time",
+    "work_mode": "Hybrid",
+    "location": "Seattle, WA",
+    "posted_date": "2026-04-01",
+    "closing_date": "2026-06-30",
+    "total_applications": 15,
+    "active_applications": 12,
+    "status": "active"
+  },
+  "job_requirements": {
+    "experience": {
+      "min_years": 2,
+      "max_years": 5,
+      "required": true
+    },
+    "education": {
+      "minimum": "Bachelor's in Computer Science or related field",
+      "preferred": "Master's degree"
+    },
+    "technical_skills": {
+      "must_have": [
+        "Java",
+        "Spring Boot",
+        "Spring MVC",
+        "Hibernate/JPA",
+        "REST APIs",
+        "PostgreSQL or MySQL",
+        "Git",
+        "Docker basics"
+      ],
+      "good_to_have": [
+        "Microservices",
+        "Spring Cloud",
+        "Apache Kafka",
+        "Redis",
+        "Kubernetes",
+        "CI/CD",
+        "AWS"
+      ]
+    },
+    "soft_skills": [
+      "Problem-solving",
+      "Team leadership",
+      "Communication",
+      "Agile methodology"
+    ],
+    "certifications": {
+      "required": [],
+      "preferred": [
+        "Oracle Certified Professional (OCP) - Java SE 11/17",
+        "AWS Solutions Architect Associate",
+        "Spring Professional"
+      ]
+    }
+  },
+  "matching_criteria": {
+    "weightage": {
+      "technical_skills": 40,
+      "experience": 25,
+      "education": 15,
+      "certifications": 10,
+      "soft_skills": 10
+    },
+    "bonus_points": {
+      "portfolio_url": 2,
+      "github_contributions": 1,
+      "relevant_certifications": 2
+    }
+  },
+  "candidates": [
+    {
+      "id": "C003",
+      "rank": 1,
+      "name": "Michael Chen",
+      "match_percentage": 94,
+      "match_grade": "A",
+      "recommendation": "Highly Recommended",
+      "status": "shortlisted",
+      "applied_date": "2026-04-08",
+      "contact": {
+        "email": "michael.chen@email.com",
+        "phone": "+1-555-0103",
+        "linkedin_url": "https://linkedin.com/in/michaelchen-senior",
+        "github_url": "https://github.com/michaelchen",
+        "portfolio_url": "https://michaelchen.tech"
+      },
+      "current_position": {
+        "company": "FinanceApp Corp",
+        "designation": "Java Developer",
+        "location": "Seattle, WA",
+        "experience_years": 4
+      },
+      "expected_salary": {
+        "min": 95000,
+        "max": 115000,
+        "currency": "USD"
+      },
+      "notice_period_days": 21,
+      "willing_to_relocate": true,
+      "match_breakdown": {
+        "technical_skills": {
+          "score": 36,
+          "max_score": 40,
+          "must_have_matched": 8,
+          "must_have_total": 8,
+          "good_to_have_matched": 5,
+          "good_to_have_total": 7,
+          "matched_skills": ["Java", "Spring Boot", "Spring MVC", "Hibernate/JPA", "REST APIs", "PostgreSQL", "Docker", "Git"],
+          "missing_skills": [],
+          "extra_skills": ["MongoDB", "Redis", "Kafka", "Kubernetes", "AWS", "Jenkins", "Mockito", "Microservices"]
+        },
+        "experience": {
+          "score": 23,
+          "max_score": 25,
+          "required_years": "2-5 years",
+          "candidate_years": 4,
+          "within_range": true,
+          "relevance": "Directly relevant fintech experience",
+          "leadership_mentioned": true
+        },
+        "education": {
+          "score": 14,
+          "max_score": 15,
+          "highest_degree": "M.S. Computer Science",
+          "institution": "University of Washington",
+          "institution_ranking": "Top 50"
+        },
+        "certifications": {
+          "score": 9,
+          "max_score": 10,
+          "certifications": [
+            {"name": "Oracle Certified Professional - Java SE 11", "relevance": "high", "points": 5},
+            {"name": "AWS Solutions Architect Associate", "relevance": "medium", "points": 4}
+          ]
+        },
+        "soft_skills": {
+          "score": 10,
+          "max_score": 10,
+          "skills_demonstrated": ["Leadership", "Communication", "Problem Solving", "Mentoring"]
+        },
+        "bonus_points": 2,
+        "bonus_breakdown": {
+          "portfolio_url": 2
+        },
+        "penalty_points": 0
+      },
+      "skill_gaps": {
+        "critical_gaps": [],
+        "minor_gaps": []
+      },
+      "actions": ["View Profile", "Schedule Interview", "Download Resume", "Shortlist", "Reject"]
+    },
+    {
+      "id": "C013",
+      "rank": 2,
+      "name": "Daniel Thomas",
+      "match_percentage": 78,
+      "match_grade": "B+",
+      "recommendation": "Good Candidate - Review for Interview",
+      "status": "new",
+      "applied_date": "2026-04-15",
+      "contact": {
+        "email": "daniel.thomas@email.com",
+        "phone": "+1-555-0113",
+        "linkedin_url": "https://linkedin.com/in/danielthomas-java",
+        "github_url": "https://github.com/danielt",
+        "portfolio_url": null
+      },
+      "current_position": {
+        "company": "DevStudio",
+        "designation": "Software Developer",
+        "location": "Miami, FL",
+        "experience_years": 2
+      },
+      "expected_salary": {
+        "min": 65000,
+        "max": 80000,
+        "currency": "USD"
+      },
+      "notice_period_days": 14,
+      "willing_to_relocate": true,
+      "match_breakdown": {
+        "technical_skills": {
+          "score": 28,
+          "max_score": 40,
+          "must_have_matched": 6,
+          "must_have_total": 8,
+          "good_to_have_matched": 2,
+          "good_to_have_total": 7,
+          "matched_skills": ["Java", "Spring Boot", "Hibernate", "REST APIs", "PostgreSQL", "Git"],
+          "missing_skills": ["Spring MVC", "Docker"],
+          "extra_skills": ["React"]
+        },
+        "experience": {
+          "score": 18,
+          "max_score": 25,
+          "required_years": "2-5 years",
+          "candidate_years": 2,
+          "within_range": true,
+          "relevance": "Relevant software development experience",
+          "leadership_mentioned": false
+        },
+        "education": {
+          "score": 12,
+          "max_score": 15,
+          "highest_degree": "B.S. Computer Science",
+          "institution": "University of Florida",
+          "institution_ranking": "Top 100"
+        },
+        "certifications": {
+          "score": 4,
+          "max_score": 10,
+          "certifications": []
+        },
+        "soft_skills": {
+          "score": 8,
+          "max_score": 10,
+          "skills_demonstrated": ["Team Player", "Adaptable"]
+        },
+        "bonus_points": 1,
+        "bonus_breakdown": {
+          "github_contributions": 1
+        },
+        "penalty_points": 0
+      },
+      "skill_gaps": {
+        "critical_gaps": ["Spring MVC experience needed", "Docker knowledge required"],
+        "minor_gaps": ["Unit testing experience", "Additional certifications"]
+      },
+      "actions": ["View Profile", "Shortlist", "Schedule Interview", "Download Resume", "Reject"]
+    },
+    {
+      "id": "C004",
+      "rank": 3,
+      "name": "Sarah Johnson",
+      "match_percentage": 72,
+      "match_grade": "B+",
+      "recommendation": "Consider for Interview",
+      "status": "new",
+      "applied_date": "2026-04-14",
+      "contact": {
+        "email": "sarah.johnson@email.com",
+        "phone": "+1-555-0104",
+        "linkedin_url": "https://linkedin.com/in/sarahjohnson-dev",
+        "github_url": "https://github.com/sarahj",
+        "portfolio_url": null
+      },
+      "current_position": {
+        "company": "StartupXYZ",
+        "designation": "Software Developer",
+        "location": "Austin, TX",
+        "experience_years": 3
+      },
+      "expected_salary": {
+        "min": 85000,
+        "max": 100000,
+        "currency": "USD"
+      },
+      "notice_period_days": 14,
+      "willing_to_relocate": true,
+      "match_breakdown": {
+        "technical_skills": {
+          "score": 26,
+          "max_score": 40,
+          "must_have_matched": 5,
+          "must_have_total": 8,
+          "good_to_have_matched": 1,
+          "good_to_have_total": 7,
+          "matched_skills": ["Java", "Spring Boot", "REST APIs", "Git", "Agile"],
+          "missing_skills": ["Spring MVC", "Hibernate", "PostgreSQL", "Docker"],
+          "extra_skills": ["React", "MySQL"]
+        },
+        "experience": {
+          "score": 17,
+          "max_score": 25,
+          "required_years": "2-5 years",
+          "candidate_years": 3,
+          "within_range": true,
+          "relevance": "Relevant development experience",
+          "leadership_mentioned": false
+        },
+        "education": {
+          "score": 12,
+          "max_score": 15,
+          "highest_degree": "B.S. Computer Science",
+          "institution": "UT Austin",
+          "institution_ranking": "Top 50"
+        },
+        "certifications": {
+          "score": 2,
+          "max_score": 10,
+          "certifications": []
+        },
+        "soft_skills": {
+          "score": 8,
+          "max_score": 10,
+          "skills_demonstrated": ["Team Player", "Communication", "Adaptability"]
+        },
+        "bonus_points": 1,
+        "bonus_breakdown": {
+          "github_contributions": 1
+        },
+        "penalty_points": 0
+      },
+      "skill_gaps": {
+        "critical_gaps": ["Hibernate/JPA required", "PostgreSQL experience needed", "Docker basics required"],
+        "minor_gaps": ["Spring MVC knowledge", "Professional certifications"]
+      },
+      "actions": ["View Profile", "Shortlist", "Download Resume", "Reject"]
+    },
+    {
+      "id": "C001",
+      "rank": 4,
+      "name": "John Smith",
+      "match_percentage": 68,
+      "match_grade": "B",
+      "recommendation": "Consider for Junior Role",
+      "status": "new",
+      "applied_date": "2026-04-10",
+      "contact": {
+        "email": "john.smith@email.com",
+        "phone": "+1-555-0101",
+        "linkedin_url": "https://linkedin.com/in/johnsmith-dev",
+        "github_url": "https://github.com/johnsmith",
+        "portfolio_url": null
+      },
+      "current_position": {
+        "company": "TechStart Inc.",
+        "designation": "Junior Software Developer",
+        "location": "New York, NY",
+        "experience_years": 1
+      },
+      "expected_salary": {
+        "min": 55000,
+        "max": 70000,
+        "currency": "USD"
+      },
+      "notice_period_days": 14,
+      "willing_to_relocate": true,
+      "match_breakdown": {
+        "technical_skills": {
+          "score": 24,
+          "max_score": 40,
+          "must_have_matched": 5,
+          "must_have_total": 8,
+          "good_to_have_matched": 1,
+          "good_to_have_total": 7,
+          "matched_skills": ["Java", "OOP", "SQL", "Git", "JUnit"],
+          "missing_skills": ["Spring Boot", "Spring MVC", "Hibernate", "REST APIs", "PostgreSQL", "Docker"],
+          "extra_skills": ["Python", "Maven"]
+        },
+        "experience": {
+          "score": 14,
+          "max_score": 25,
+          "required_years": "2-5 years",
+          "candidate_years": 1,
+          "within_range": false,
+          "relevance": "Limited professional experience",
+          "leadership_mentioned": false
+        },
+        "education": {
+          "score": 12,
+          "max_score": 15,
+          "highest_degree": "B.S. Computer Science",
+          "institution": "NYU",
+          "institution_ranking": "Top 50"
+        },
+        "certifications": {
+          "score": 5,
+          "max_score": 10,
+          "certifications": [
+            {"name": "Oracle Certified Associate - Java SE 8", "relevance": "medium", "points": 5}
+          ]
+        },
+        "soft_skills": {
+          "score": 8,
+          "max_score": 10,
+          "skills_demonstrated": ["Communication", "Teamwork", "Problem Solving"]
+        },
+        "bonus_points": 1,
+        "bonus_breakdown": {
+          "relevant_certifications": 1
+        },
+        "penalty_points": 0
+      },
+      "skill_gaps": {
+        "critical_gaps": ["Spring Boot required", "REST API development experience", "Hibernate/JPA", "PostgreSQL"],
+        "minor_gaps": ["Docker knowledge", "More professional experience needed"]
+      },
+      "actions": ["View Profile", "Consider for Entry Level", "Download Resume", "Keep in Pool"]
+    },
+    {
+      "id": "C002",
+      "rank": 5,
+      "name": "Emily Davis",
+      "match_percentage": 45,
+      "match_grade": "D",
+      "recommendation": "Keep in Talent Pool for Future",
+      "status": "new",
+      "applied_date": "2026-04-12",
+      "contact": {
+        "email": "emily.davis@email.com",
+        "phone": "+1-555-0102",
+        "linkedin_url": "https://linkedin.com/in/emilydavis-java",
+        "github_url": "https://github.com/emilydavis",
+        "portfolio_url": null
+      },
+      "current_position": {
+        "company": "Recent Graduate",
+        "designation": "N/A",
+        "location": "San Francisco, CA",
+        "experience_years": 0
+      },
+      "expected_salary": {
+        "min": 50000,
+        "max": 60000,
+        "currency": "USD"
+      },
+      "notice_period_days": 30,
+      "willing_to_relocate": false,
+      "match_breakdown": {
+        "technical_skills": {
+          "score": 15,
+          "max_score": 40,
+          "must_have_matched": 2,
+          "must_have_total": 8,
+          "good_to_have_matched": 0,
+          "good_to_have_total": 7,
+          "matched_skills": ["Java", "SQL"],
+          "missing_skills": ["Spring Boot", "Spring MVC", "Hibernate", "REST APIs", "PostgreSQL", "Docker", "Git"],
+          "extra_skills": ["Python", "HTML", "CSS"]
+        },
+        "experience": {
+          "score": 8,
+          "max_score": 25,
+          "required_years": "2-5 years",
+          "candidate_years": 0,
+          "within_range": false,
+          "relevance": "Fresh graduate, no professional experience",
+          "leadership_mentioned": false
+        },
+        "education": {
+          "score": 13,
+          "max_score": 15,
+          "highest_degree": "B.S. Software Engineering",
+          "institution": "Stanford University",
+          "institution_ranking": "Top 5"
+        },
+        "certifications": {
+          "score": 0,
+          "max_score": 10,
+          "certifications": []
+        },
+        "soft_skills": {
+          "score": 6,
+          "max_score": 10,
+          "skills_demonstrated": ["Quick Learner", "Analytical Thinking"]
+        },
+        "bonus_points": 0,
+        "bonus_breakdown": {},
+        "penalty_points": -3
+      },
+      "skill_gaps": {
+        "critical_gaps": ["No professional experience", "Spring Boot required", "REST APIs required", "Docker basics", "Not willing to relocate"],
+        "minor_gaps": ["Professional certifications", "Git proficiency"]
+      },
+      "actions": ["View Profile", "Keep in Talent Pool", "Consider for Internship"]
+    }
+  ],
+  "pagination": {
+    "current_page": 1,
+    "total_pages": 3,
+    "total_candidates": 15,
+    "showing": "1-5 of 15",
+    "has_next": true,
+    "has_previous": false
+  },
+  "summary": {
+    "total_candidates": 15,
+    "candidates_by_grade": {
+      "A+": 0,
+      "A": 1,
+      "B+": 2,
+      "B": 1,
+      "C": 0,
+      "D": 1
+    },
+    "average_match_percentage": 72,
+    "highest_match": 94,
+    "lowest_match": 45,
+    "candidates_above_70_percent": 3,
+    "candidates_above_50_percent": 4
+  },
+  "filter_options": {
+    "available_filters": [
+      {"name": "match_percentage", "label": "Match Percentage", "type": "range", "min": 0, "max": 100},
+      {"name": "experience_years", "label": "Experience Years", "type": "range", "min": 0, "max": 15},
+      {"name": "status", "label": "Status", "type": "enum", "values": ["new", "shortlisted", "interview_scheduled", "rejected"]},
+      {"name": "grade", "label": "Grade", "type": "enum", "values": ["A+", "A", "B+", "B", "C", "D"]}
+    ],
+    "sort_options": [
+      {"value": "match_percentage", "label": "Match Percentage (Default)"},
+      {"value": "experience", "label": "Experience (Years)"},
+      {"value": "applied_date", "label": "Applied Date"},
+      {"value": "name", "label": "Name (A-Z)"}
+    ]
+  }
+}

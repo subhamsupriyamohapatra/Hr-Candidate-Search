@@ -1,0 +1,180 @@
+{
+  "info": {
+    "_postman_id": "hr-view-candidates",
+    "name": "HR View Candidates - Ready to Use",
+    "description": "Pre-configured request to view all candidates sorted by match percentage",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://api.yourplatform.com",
+      "type": "string"
+    },
+    {
+      "key": "jobId",
+      "value": "JOB001",
+      "type": "string"
+    },
+    {
+      "key": "token",
+      "value": "YOUR_BEARER_TOKEN_HERE",
+      "type": "string"
+    }
+  ],
+  "item": [
+    {
+      "name": "📊 View All Candidates (Sorted by Match %)",
+      "event": [],
+      "request": {
+        "name": "View All Candidates for Job Opening",
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?sort_by=match_percentage&order=desc",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+          "query": [
+            {
+              "key": "sort_by",
+              "value": "match_percentage",
+              "description": "Sort by match percentage"
+            },
+            {
+              "key": "order",
+              "value": "desc",
+              "description": "Descending order (highest first)"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "description": "Get all candidates who applied for this job opening, sorted by match percentage in decreasing order"
+      },
+      "response": []
+    },
+    {
+      "name": "🔝 Top Candidates Only (70%+ Match)",
+      "event": [],
+      "request": {
+        "name": "Top Candidates Only",
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?min_match=70&sort_by=match_percentage&order=desc",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+          "query": [
+            {
+              "key": "min_match",
+              "value": "70",
+              "description": "Minimum 70% match"
+            },
+            {
+              "key": "sort_by",
+              "value": "match_percentage"
+            },
+            {
+              "key": "order",
+              "value": "desc"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "description": "Get only candidates with 70% or higher match percentage"
+      },
+      "response": []
+    },
+    {
+      "name": "⭐ A-Grade Candidates Only (85%+ Match)",
+      "event": [],
+      "request": {
+        "name": "A-Grade Candidates",
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates?min_match=85&sort_by=match_percentage&order=desc",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "jobs", "{{jobId}}", "candidates"],
+          "query": [
+            {
+              "key": "min_match",
+              "value": "85",
+              "description": "Minimum 85% match - A grade"
+            },
+            {
+              "key": "sort_by",
+              "value": "match_percentage"
+            },
+            {
+              "key": "order",
+              "value": "desc"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "description": "Get only A-grade candidates (85%+ match)"
+      },
+      "response": []
+    },
+    {
+      "name": "📋 View Single Candidate Details",
+      "event": [],
+      "request": {
+        "name": "View Candidate Details",
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/candidates/C003",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "jobs", "{{jobId}}", "candidates", "C003"]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "description": "Get detailed profile and match analysis for a specific candidate (C003 = Michael Chen, top match)"
+      },
+      "response": []
+    },
+    {
+      "name": "📊 Job Dashboard Overview",
+      "event": [],
+      "request": {
+        "name": "Dashboard",
+        "url": {
+          "raw": "{{baseUrl}}/api/v1/jobs/{{jobId}}/dashboard",
+          "host": ["{{baseUrl}}"],
+          "path": ["api", "v1", "jobs", "{{jobId}}", "dashboard"]
+        },
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}"
+          }
+        ],
+        "description": "Get dashboard with match distribution, statistics, and pipeline overview"
+      },
+      "response": []
+    }
+  ]
+}

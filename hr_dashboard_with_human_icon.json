@@ -1,0 +1,167 @@
+{
+  "success": true,
+  "message": "HR Dashboard data retrieved successfully",
+  "data": {
+    "job_details": {
+      "job_id": "JOB001",
+      "job_title": "Java Developer - Mid Level",
+      "department": "Engineering",
+      "location": "Seattle, WA",
+      "experience_required": "2-5 years",
+      "salary_range": "$75,000 - $110,000",
+      "posted_date": "2026-04-01",
+      "total_applications": 15,
+      "active_applications": 12
+    },
+    "dashboard_overview": {
+      "total_candidates": 15,
+      "new_applications": 4,
+      "under_review": 3,
+      "shortlisted": 2,
+      "interview_scheduled": 1,
+      "offer_extended": 0,
+      "rejected": 5,
+      "average_match_percentage": 72,
+      "highest_match": 94,
+      "lowest_match": 45
+    },
+    "candidates_with_profile_action": {
+      "action_type": "click_human_icon",
+      "action_label": "Click 👤 icon to view full profile",
+      "candidates": [
+        {
+          "candidate_id": "C003",
+          "name": "Michael Chen",
+          "match_percentage": 94,
+          "match_grade": "A",
+          "status": "shortlisted",
+          "applied_date": "2026-04-08",
+          "experience_years": 4,
+          "current_company": "FinanceApp Corp",
+          "current_role": "Java Developer",
+          "location": "Seattle, WA",
+          "expected_salary": "$95,000 - $115,000",
+          "human_icon_clicked": false,
+          "profile_preview": {
+            "email": "michael.chen@email.com",
+            "phone": "+1-555-0103",
+            "skills_summary": "Java, Spring Boot, Microservices, AWS",
+            "education": "M.S. Computer Science",
+            "certifications": 2
+          },
+          "full_profile": null
+        },
+        {
+          "candidate_id": "C013",
+          "name": "Daniel Thomas",
+          "match_percentage": 78,
+          "match_grade": "B+",
+          "status": "new",
+          "applied_date": "2026-04-15",
+          "experience_years": 2,
+          "current_company": "DevStudio",
+          "current_role": "Software Developer",
+          "location": "Miami, FL",
+          "expected_salary": "$65,000 - $80,000",
+          "human_icon_clicked": false,
+          "profile_preview": {
+            "email": "daniel.thomas@email.com",
+            "phone": "+1-555-0113",
+            "skills_summary": "Java, Spring Boot, REST APIs",
+            "education": "B.S. Computer Science",
+            "certifications": 0
+          },
+          "full_profile": null
+        },
+        {
+          "candidate_id": "C004",
+          "name": "Sarah Johnson",
+          "match_percentage": 72,
+          "match_grade": "B+",
+          "status": "new",
+          "applied_date": "2026-04-14",
+          "experience_years": 3,
+          "current_company": "StartupXYZ",
+          "current_role": "Software Developer",
+          "location": "Austin, TX",
+          "expected_salary": "$85,000 - $100,000",
+          "human_icon_clicked": false,
+          "profile_preview": {
+            "email": "sarah.johnson@email.com",
+            "phone": "+1-555-0104",
+            "skills_summary": "Java, Spring Boot, React",
+            "education": "B.S. Computer Science",
+            "certifications": 0
+          },
+          "full_profile": null
+        },
+        {
+          "candidate_id": "C001",
+          "name": "John Smith",
+          "match_percentage": 68,
+          "match_grade": "B",
+          "status": "new",
+          "applied_date": "2026-04-10",
+          "experience_years": 1,
+          "current_company": "TechStart Inc.",
+          "current_role": "Junior Developer",
+          "location": "New York, NY",
+          "expected_salary": "$55,000 - $70,000",
+          "human_icon_clicked": false,
+          "profile_preview": {
+            "email": "john.smith@email.com",
+            "phone": "+1-555-0101",
+            "skills_summary": "Java, SQL, Git",
+            "education": "B.S. Computer Science",
+            "certifications": 1
+          },
+          "full_profile": null
+        },
+        {
+          "candidate_id": "C002",
+          "name": "Emily Davis",
+          "match_percentage": 45,
+          "match_grade": "D",
+          "status": "new",
+          "applied_date": "2026-04-12",
+          "experience_years": 0,
+          "current_company": "Recent Graduate",
+          "current_role": "N/A",
+          "location": "San Francisco, CA",
+          "expected_salary": "$50,000 - $60,000",
+          "human_icon_clicked": false,
+          "profile_preview": {
+            "email": "emily.davis@email.com",
+            "phone": "+1-555-0102",
+            "skills_summary": "Java, SQL, Python",
+            "education": "B.S. Software Engineering",
+            "certifications": 0
+          },
+          "full_profile": null
+        }
+      ]
+    },
+    "navigation_options": {
+      "tabs": [
+        {"id": "all", "label": "All Candidates", "count": 15, "active": true},
+        {"id": "new", "label": "New", "count": 4, "active": false},
+        {"id": "shortlisted", "label": "Shortlisted", "count": 2, "active": false},
+        {"id": "interview", "label": "Interview", "count": 1, "active": false},
+        {"id": "offer", "label": "Offer", "count": 0, "active": false},
+        {"id": "rejected", "label": "Rejected", "count": 5, "active": false}
+      ],
+      "filters": [
+        {"id": "match_all", "label": "All Matches", "selected": true},
+        {"id": "match_70", "label": "70%+ Match", "selected": false},
+        {"id": "match_80", "label": "80%+ Match", "selected": false},
+        {"id": "match_90", "label": "90%+ Match", "selected": false}
+      ],
+      "sort_options": [
+        {"id": "match_desc", "label": "Match % (High to Low)", "selected": true},
+        {"id": "match_asc", "label": "Match % (Low to High)", "selected": false},
+        {"id": "exp_desc", "label": "Experience (High to Low)", "selected": false},
+        {"id": "date_desc", "label": "Recent Applications", "selected": false}
+      ]
+    }
+  }
+}
